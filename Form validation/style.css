@@ -1,12 +1,12 @@
 body{
     font-family:Arial, Helvetica, sans-serif;
-    background:#f5e7c0;
+    background:#bdbdbd;
 }
 
 .container{
     width:350px;
     margin:50px auto;
-    background:rgb(125, 102, 51);
+    background:#188aa9;
     padding:25px;
     border-radius:10px;
     box-shadow:0px 0px 10px gray;
@@ -33,7 +33,7 @@ button{
 }
 
 button:hover{
-    background:#084298;
+    background:#828282;
 }
 
 #message{

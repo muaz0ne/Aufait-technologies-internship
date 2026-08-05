@@ -1,7 +1,7 @@
 {
   "name": "internship-arufait_technologies",
   "version": "1.0.0",
-  "description": "",
+  "description": "This a folder containing all my internship works in Arufait technologies",
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
@@ -11,6 +11,17 @@
   "license": "ISC",
   "type": "commonjs",
   "dependencies": {
-    "express": "^5.2.1"
-  }
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "mongoose": "^9.8.1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Amil-7107/Internship-Arufait_Technologies.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Amil-7107/Internship-Arufait_Technologies/issues"
+  },
+  "homepage": "https://github.com/Amil-7107/Internship-Arufait_Technologies#readme"
 }
